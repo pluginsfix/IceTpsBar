@@ -1,0 +1,19 @@
+config-version: 1
+
+update-interval-ticks: 20
+auto-enable-on-join: false
+
+bossbar:
+  overlay: PROGRESS
+  title: "&#FFFF00◆ &fTPS: {tps_color}{tps} &8| &fMSPT: &#FFFF00{mspt}ms &8| &fRAM: &#FFFF00{ram_used}&f/&#FFFF00{ram_max}MB &8| &fОнлайн: &#FFFF00{online}&f/&#FFFF00{max_players}"
+  colors:
+    good: GREEN
+    medium: YELLOW
+    low: RED
+  text-colors:
+    good: "&#55FF55"
+    medium: "&#FFFF00"
+    low: "&#FB8808"
+  thresholds:
+    good: 18.0
+    medium: 15.0

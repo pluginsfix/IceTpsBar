@@ -1,0 +1,36 @@
+command:
+  no-permission:
+    - "[message] &#FB8808▶ &fНедостаточно &#FB8808прав &fдля выполнения этой команды!"
+    - "[sound] BLOCK_ANVIL_LAND"
+  player-only:
+    - "[message] &#FB8808▶ &fЭту команду может использовать &#FB8808только игрок&f!"
+  usage:
+    - "[message] &#FB8808▶ &fНеверное использование. Введите &#FFFF00/tpsbar help &fдля справки."
+  reloaded:
+    - "[message] &#FFFF00◆ &fКонфигурация и сообщения &#FFFF00успешно перезагружены&f!"
+    - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+  reload-failed:
+    - "[message] &#FB8808▶ &fОшибка чтения &#FB8808config.yml&f! Проверьте консоль сервера."
+    - "[sound] BLOCK_ANVIL_LAND"
+  help:
+    - "[message] "
+    - "[message] &#FFFF00▶ &fУправление панелью мониторинга TPS:"
+    - "[message] "
+    - "[message]   &#FFFF00◆ &f/tpsbar &8— &fвключить или выключить панель"
+    - "[message]   &#FFFF00◆ &f/tpsbar on &8— &fвключить панель"
+    - "[message]   &#FFFF00◆ &f/tpsbar off &8— &fвыключить панель"
+    - "[message]   &#FFFF00◆ &f/tpsbar reload &8— &fперезагрузить конфигурацию"
+    - "[message]   &#FFFF00◆ &f/tpsbar help &8— &fпоказать эту справку"
+    - "[message] "
+
+tpsbar:
+  enabled:
+    - "[message] &#FFFF00◆ &fПанель мониторинга TPS &#FFFF00включена&f!"
+    - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+  disabled:
+    - "[message] &#FB8808▶ &fПанель мониторинга TPS &#FB8808выключена&f!"
+    - "[sound] BLOCK_NOTE_BLOCK_BASS"
+  already-enabled:
+    - "[message] &#FB8808▶ &fПанель мониторинга TPS уже &#FFFF00включена&f!"
+  already-disabled:
+    - "[message] &#FB8808▶ &fПанель мониторинга TPS уже &#FB8808выключена&f!"

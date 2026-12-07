@@ -1,0 +1,24 @@
+name: IceTpsBar
+version: 1.0.0
+main: pluginsfix.icetpsbar.IceTpsBar
+api-version: '1.21'
+author: pluginsfix
+description: Admin TPS, MSPT, RAM and online players BossBar monitor
+folia-supported: true
+
+commands:
+  tpsbar:
+    description: Toggle the server performance BossBar
+    usage: /tpsbar [on|off|reload|help]
+    permission: icetpsbar.use
+
+permissions:
+  icetpsbar.use:
+    description: Allows toggling the TPS BossBar
+    default: op
+  icetpsbar.reload:
+    description: Allows reloading IceTpsBar configuration
+    default: op
+  icetpsbar.auto:
+    description: Automatically enables the TPS BossBar on join when auto-enable-on-join is true
+    default: op
